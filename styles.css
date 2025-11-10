@@ -17,5 +17,6 @@ form{
     text-align: center;
 }
 form>*{
+    
     margin: 10px;
 }

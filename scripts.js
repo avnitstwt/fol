@@ -1,7 +1,11 @@
-const fs = require("fs");
-const filePath = "./tasks.json";
-
-
+addEventListener('DOMContentLoaded',()=>{
+const formDetail = document.getElementById('form')
+const inValue = document.getElementById('in-value')
+const inTest = document.getElementById('in-test')
+    const fs = require("fs");
+    const filePath = "./tasks.json";
+inTest.innerHTML = `<h2>hello</h2>`
+    
 const loadTask = () => {
     try {
         const dataBuffer = fs.readFileSync(filePath);
@@ -44,3 +48,4 @@ else if (command === 'list') {
 } else {
     console.log("Command not found!");
 }
+})
